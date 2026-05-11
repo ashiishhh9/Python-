@@ -1,0 +1,2 @@
+I am writing this from the wMode File and overwriting the text file which was made in the CreatingFile.py file
+ This content is written from the append mode

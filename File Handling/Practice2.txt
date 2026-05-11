@@ -1,0 +1,1 @@
+This is written from the with...By creating the new file named as Practice2.txt
